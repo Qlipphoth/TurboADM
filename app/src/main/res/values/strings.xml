@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TurboADM</string>
+    <string name="notif_channel_progress_name">下载进度</string>
+    <string name="notif_channel_progress_desc">显示后台多线程下载的实时进度与速度</string>
+    <string name="notif_channel_events_name">下载完成与提醒</string>
+    <string name="notif_channel_events_desc">任务下载完成或失败时发送通知</string>
+</resources>
